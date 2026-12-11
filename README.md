@@ -5,8 +5,8 @@
 
 ## Sobre mi
 
-- 💻 Desarrollador junior / Junior Developer
-- 🧑‍🎓 Actualmente estoy terminando mis estudios de Desarrollo de Aplicaciones Multiplataforma (2024-2026)
+- 💻 Desarrollador AL / AL Developer
+- 🧑‍🎓 Azure, Devops & security
 - 🤓 Always learning new things
 - ⏩ In search of new challenges
 
