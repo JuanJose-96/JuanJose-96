@@ -8,7 +8,7 @@
 - 💻 Desarrollador AL / AL Developer
 - 🧑‍🎓 Azure, Devops & security
 - 🤓 Always learning new things
-- ⏩ In search of new challenges
+- ⏩ Agentic AI Business Central
 
 
 ## Tech Stack
