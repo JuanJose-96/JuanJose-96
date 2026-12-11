@@ -1,7 +1,7 @@
 <div align="center">
 <h1 align = "center"> <strong>Hola, bienvenido a mi perfil de Github!</strong> <img src="https://github.com/abdoachhoubi/abdoachhoubi/blob/main/gifs/Hi.gif" width="30"></h1>  
 </div>
-<img src="image/imagenGithub.png" height= 270, width=1100>
+<img src="image/Panorama tecnológico de Business Central y seguridad.png" height= 270, width=1100>
 
 ## Sobre mi
 
